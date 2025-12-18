@@ -1,1 +1,1 @@
-print('git basics lecture 1')
+print('my name is Git')
